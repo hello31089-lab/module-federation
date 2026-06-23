@@ -7,6 +7,7 @@ const ProductCard = ({ product }) => {
         productId: product.id,
         productName: product.name,
         price: product.price,
+        time: Date.now(),
         action: 'add'
       }
     window.dispatchEvent(new CustomEvent('cartUpdate', {

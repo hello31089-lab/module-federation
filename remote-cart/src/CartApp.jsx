@@ -47,7 +47,7 @@ const CartApp = () => {
       ) : (
         <>
           {cartItems.map(item => (
-            <CartItem key={item.productId} item={item} />
+            <CartItem key={item.time} item={item} />
           ))}
           
           <div style={{
